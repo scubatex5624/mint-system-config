@@ -1,0 +1,7 @@
+com.rustdesk.RustDesk
+md.obsidian.Obsidian
+org.freedesktop.Platform
+org.freedesktop.Platform.GL.default
+org.freedesktop.Platform.GL.default
+org.freedesktop.Platform.codecs-extra
+org.gtk.Gtk3theme.Mint-Y-Dark-Blue
